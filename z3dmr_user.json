@@ -3164,6 +3164,21 @@
       "has_valid_email": 0,
       "account_unvalidated": 0,
       "account_validation_status": "validated"
+    },
+    {
+      "name": "NISFAN FAJRI",
+      "fname": "NISFAN FAJRI",
+      "surname": "",
+      "country": "INDONESIA",
+      "callsign": "BL26AJT",
+      "city": "PIDIE",
+      "radio_id": 1025253,
+      "id": 1025253,
+      "state": "ACEH",
+      "has_valid_callsign": "1",
+      "has_valid_email": 0,
+      "account_unvalidated": 0,
+      "account_validation_status": "validated"
     }
   ]
 }
