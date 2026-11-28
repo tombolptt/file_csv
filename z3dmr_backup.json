@@ -1696,6 +1696,14 @@
       "city": "TEGAL",
       "state": "JAWA TENGAH",
       "country": "INDONESIA"
+    },
+    {
+      "dmrId": 1025253,
+      "callsign": "BL26AJT",
+      "name": "NISFAN FAJRI",
+      "city": "PIDIE",
+      "state": "ACEH",
+      "country": "INDONESIA"
     }
   ],
   "masterServers": [
