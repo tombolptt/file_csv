@@ -3179,6 +3179,21 @@
       "has_valid_email": 0,
       "account_unvalidated": 0,
       "account_validation_status": "validated"
+    },
+    {
+      "name": "GILANG YANUAR RAMADHAN",
+      "fname": "GILANG YANUAR RAMADHAN",
+      "surname": "",
+      "country": "INDONESIA",
+      "callsign": "AA26GYR",
+      "city": "PURWOREJO",
+      "radio_id": 1025254,
+      "id": 1025254,
+      "state": "JAWA TENGAH",
+      "has_valid_callsign": "1",
+      "has_valid_email": 0,
+      "account_unvalidated": 0,
+      "account_validation_status": "validated"
     }
   ]
 }
