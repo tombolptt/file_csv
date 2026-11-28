@@ -1704,6 +1704,14 @@
       "city": "PIDIE",
       "state": "ACEH",
       "country": "INDONESIA"
+    },
+    {
+      "dmrId": 1025254,
+      "callsign": "AA26GYR",
+      "name": "GILANG YANUAR RAMADHAN",
+      "city": "PURWOREJO",
+      "state": "JAWA TENGAH",
+      "country": "INDONESIA"
     }
   ],
   "masterServers": [
