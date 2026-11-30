@@ -1712,6 +1712,14 @@
       "city": "PURWOREJO",
       "state": "JAWA TENGAH",
       "country": "INDONESIA"
+    },
+    {
+      "dmrId": 1025255,
+      "callsign": "DA26ARN",
+      "name": "ARDIAN NOR",
+      "city": "BANJAR",
+      "state": "KALIMANTAN SELATAN",
+      "country": "INDONESIA"
     }
   ],
   "masterServers": [
