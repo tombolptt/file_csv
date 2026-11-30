@@ -3194,6 +3194,21 @@
       "has_valid_email": 0,
       "account_unvalidated": 0,
       "account_validation_status": "validated"
+    },
+    {
+      "name": "ARDIAN NOR",
+      "fname": "ARDIAN NOR",
+      "surname": "",
+      "country": "INDONESIA",
+      "callsign": "DA26ARN",
+      "city": "BANJAR",
+      "radio_id": 1025255,
+      "id": 1025255,
+      "state": "KALIMANTAN SELATAN",
+      "has_valid_callsign": "1",
+      "has_valid_email": 0,
+      "account_unvalidated": 0,
+      "account_validation_status": "validated"
     }
   ]
 }
