@@ -1720,6 +1720,14 @@
       "city": "BANJAR",
       "state": "KALIMANTAN SELATAN",
       "country": "INDONESIA"
+    },
+    {
+      "dmrId": 1025256,
+      "callsign": "AA26TPQ",
+      "name": "SUTIKNO",
+      "city": "PURWOREJO",
+      "state": "JAWA TENGAH",
+      "country": "INDONESIA"
     }
   ],
   "masterServers": [
