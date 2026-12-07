@@ -3224,6 +3224,21 @@
       "has_valid_email": 0,
       "account_unvalidated": 0,
       "account_validation_status": "validated"
+    },
+    {
+      "name": "ALIM",
+      "fname": "ALIM",
+      "surname": "",
+      "country": "INDONESIA",
+      "callsign": "DW26AMG",
+      "city": "BONE",
+      "radio_id": 1025257,
+      "id": 1025257,
+      "state": "SULAWESI SELATAN",
+      "has_valid_callsign": "1",
+      "has_valid_email": 0,
+      "account_unvalidated": 0,
+      "account_validation_status": "validated"
     }
   ]
 }
