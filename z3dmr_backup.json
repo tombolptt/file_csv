@@ -1728,6 +1728,14 @@
       "city": "PURWOREJO",
       "state": "JAWA TENGAH",
       "country": "INDONESIA"
+    },
+    {
+      "dmrId": 1025257,
+      "callsign": "DW26AMG",
+      "name": "ALIM",
+      "city": "BONE",
+      "state": "SULAWESI SELATAN",
+      "country": "INDONESIA"
     }
   ],
   "masterServers": [
