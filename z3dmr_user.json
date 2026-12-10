@@ -3239,6 +3239,21 @@
       "has_valid_email": 0,
       "account_unvalidated": 0,
       "account_validation_status": "validated"
+    },
+    {
+      "name": "MUHAMMAD NUR",
+      "fname": "MUHAMMAD NUR",
+      "surname": "",
+      "country": "INDONESIA",
+      "callsign": "B26MHN",
+      "city": "ADMIN. JAKARTA TIMUR",
+      "radio_id": 1025258,
+      "id": 1025258,
+      "state": "DKI JAKARTA",
+      "has_valid_callsign": "1",
+      "has_valid_email": 0,
+      "account_unvalidated": 0,
+      "account_validation_status": "validated"
     }
   ]
 }
