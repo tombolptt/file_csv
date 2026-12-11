@@ -3269,6 +3269,36 @@
       "has_valid_email": 0,
       "account_unvalidated": 0,
       "account_validation_status": "validated"
+    },
+    {
+      "name": "YOPY NUGRAHA",
+      "fname": "YOPY NUGRAHA",
+      "surname": "",
+      "country": "INDONESIA",
+      "callsign": "B26YPN",
+      "city": "ADMIN. JAKARTA BARAT",
+      "radio_id": 1025261,
+      "id": 1025261,
+      "state": "DKI JAKARTA",
+      "has_valid_callsign": "1",
+      "has_valid_email": 0,
+      "account_unvalidated": 0,
+      "account_validation_status": "validated"
+    },
+    {
+      "name": "AGUS SUDIADNYANA",
+      "fname": "AGUS SUDIADNYANA",
+      "surname": "",
+      "country": "INDONESIA",
+      "callsign": "DK26BGA",
+      "city": "BULELENG",
+      "radio_id": 1025260,
+      "id": 1025260,
+      "state": "BALI",
+      "has_valid_callsign": "1",
+      "has_valid_email": 0,
+      "account_unvalidated": 0,
+      "account_validation_status": "validated"
     }
   ]
 }
