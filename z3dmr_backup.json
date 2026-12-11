@@ -1752,6 +1752,22 @@
       "city": "BADUNG",
       "state": "BALI",
       "country": "INDONESIA"
+    },
+    {
+      "dmrId": 1025261,
+      "callsign": "B26YPN",
+      "name": "YOPY NUGRAHA",
+      "city": "ADMIN. JAKARTA BARAT",
+      "state": "DKI JAKARTA",
+      "country": "INDONESIA"
+    },
+    {
+      "dmrId": 1025260,
+      "callsign": "DK26BGA",
+      "name": "AGUS SUDIADNYANA",
+      "city": "BULELENG",
+      "state": "BALI",
+      "country": "INDONESIA"
     }
   ],
   "masterServers": [
