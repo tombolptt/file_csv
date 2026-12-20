@@ -3299,6 +3299,21 @@
       "has_valid_email": 0,
       "account_unvalidated": 0,
       "account_validation_status": "validated"
+    },
+    {
+      "name": "NURYANTO",
+      "fname": "NURYANTO",
+      "surname": "",
+      "country": "INDONESIA",
+      "callsign": "BH26NRO",
+      "city": "TANJUNG JABUNG TIMUR",
+      "radio_id": 1025262,
+      "id": 1025262,
+      "state": "JAMBI",
+      "has_valid_callsign": "1",
+      "has_valid_email": 0,
+      "account_unvalidated": 0,
+      "account_validation_status": "validated"
     }
   ]
 }
