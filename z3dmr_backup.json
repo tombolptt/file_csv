@@ -1768,6 +1768,14 @@
       "city": "BULELENG",
       "state": "BALI",
       "country": "INDONESIA"
+    },
+    {
+      "dmrId": 1025262,
+      "callsign": "BH26NRO",
+      "name": "NURYANTO",
+      "city": "TANJUNG JABUNG TIMUR",
+      "state": "JAMBI",
+      "country": "INDONESIA"
     }
   ],
   "masterServers": [
