@@ -3329,6 +3329,21 @@
       "has_valid_email": 0,
       "account_unvalidated": 0,
       "account_validation_status": "validated"
+    },
+    {
+      "name": "SALIM GUDHEL",
+      "fname": "SALIM GUDHEL",
+      "surname": "",
+      "country": "INDONESIA",
+      "callsign": "A26SMH",
+      "city": "SERANG",
+      "radio_id": 1025264,
+      "id": 1025264,
+      "state": "BANTEN",
+      "has_valid_callsign": "1",
+      "has_valid_email": 0,
+      "account_unvalidated": 0,
+      "account_validation_status": "validated"
     }
   ]
 }
