@@ -1784,6 +1784,14 @@
       "city": "AMBON",
       "state": "MALUKU",
       "country": "INDONESIA"
+    },
+    {
+      "dmrId": 1025264,
+      "callsign": "A26SMH",
+      "name": "SALIM GUDHEL",
+      "city": "SERANG",
+      "state": "BANTEN",
+      "country": "INDONESIA"
     }
   ],
   "masterServers": [
