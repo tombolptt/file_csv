@@ -1776,6 +1776,14 @@
       "city": "TANJUNG JABUNG TIMUR",
       "state": "JAMBI",
       "country": "INDONESIA"
+    },
+    {
+      "dmrId": 1025263,
+      "callsign": "DE26ALL",
+      "name": "DEDDY SYOFYAN",
+      "city": "AMBON",
+      "state": "MALUKU",
+      "country": "INDONESIA"
     }
   ],
   "masterServers": [
