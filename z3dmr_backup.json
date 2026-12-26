@@ -1792,6 +1792,14 @@
       "city": "SERANG",
       "state": "BANTEN",
       "country": "INDONESIA"
+    },
+    {
+      "dmrId": 1025265,
+      "callsign": "D26APR",
+      "name": "ASEP RAHMAT",
+      "city": "CIMAHI",
+      "state": "JAWA BARAT",
+      "country": "INDONESIA"
     }
   ],
   "masterServers": [
