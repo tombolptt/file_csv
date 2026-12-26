@@ -3344,6 +3344,21 @@
       "has_valid_email": 0,
       "account_unvalidated": 0,
       "account_validation_status": "validated"
+    },
+    {
+      "name": "ASEP RAHMAT",
+      "fname": "ASEP RAHMAT",
+      "surname": "",
+      "country": "INDONESIA",
+      "callsign": "D26APR",
+      "city": "CIMAHI",
+      "radio_id": 1025265,
+      "id": 1025265,
+      "state": "JAWA BARAT",
+      "has_valid_callsign": "1",
+      "has_valid_email": 0,
+      "account_unvalidated": 0,
+      "account_validation_status": "validated"
     }
   ]
 }
