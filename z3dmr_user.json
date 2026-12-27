@@ -3359,6 +3359,21 @@
       "has_valid_email": 0,
       "account_unvalidated": 0,
       "account_validation_status": "validated"
+    },
+    {
+      "name": "GUNARSO",
+      "fname": "GUNARSO",
+      "surname": "",
+      "country": "AUSTRALIA",
+      "callsign": "PTT26GUN",
+      "city": "SYDNEY",
+      "radio_id": 1025266,
+      "id": 1025266,
+      "state": "SYDNEY",
+      "has_valid_callsign": "1",
+      "has_valid_email": 0,
+      "account_unvalidated": 0,
+      "account_validation_status": "validated"
     }
   ]
 }
