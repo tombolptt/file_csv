@@ -1800,6 +1800,14 @@
       "city": "CIMAHI",
       "state": "JAWA BARAT",
       "country": "INDONESIA"
+    },
+    {
+      "dmrId": 1025266,
+      "callsign": "PTT26GUN",
+      "name": "GUNARSO",
+      "city": "SYDNEY",
+      "state": "SYDNEY",
+      "country": "INDONESIA"
     }
   ],
   "masterServers": [
