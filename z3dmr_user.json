@@ -3374,6 +3374,21 @@
       "has_valid_email": 0,
       "account_unvalidated": 0,
       "account_validation_status": "validated"
+    },
+    {
+      "name": "DERY SASONGKO",
+      "fname": "DERY SASONGKO",
+      "surname": "",
+      "country": "INDONESIA",
+      "callsign": "B26DAS",
+      "city": "ADMIN. JAKARTA TIMUR",
+      "radio_id": 1025267,
+      "id": 1025267,
+      "state": "DKI JAKARTA",
+      "has_valid_callsign": "1",
+      "has_valid_email": 0,
+      "account_unvalidated": 0,
+      "account_validation_status": "validated"
     }
   ]
 }
